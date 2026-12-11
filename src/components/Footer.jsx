@@ -107,9 +107,18 @@ export default function Footer() {
         {/* Copyright */}
         <div className="border-t border-slate-800 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-400 font-medium">
           <p>© {new Date().getFullYear()} شام تورز (Sham Tours) — جميع الحقوق محفوظة.</p>
-          <div className="flex items-center gap-1">
+          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
             <span>صُمم بإتقان وشغف لشركة</span>
             <span className="text-amber-400 font-bold">شام تورز أونلاين</span>
+            <span className="text-slate-600">·</span>
+            <a
+              href="https://am8ed.site"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-amber-400 transition-colors"
+            >
+              تطوير: Amged Sayed
+            </a>
           </div>
         </div>
 
